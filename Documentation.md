@@ -1,0 +1,1 @@
+This is a place to gather all the specifications when the first version has been completed.
