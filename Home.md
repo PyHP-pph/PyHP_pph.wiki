@@ -1,9 +1,8 @@
 Welcome to the PyHP++# wiki!
 
-- [About the language](lang)
-    - [Is this a real language?](lang/real)
-    - [Can I run it?](lang/run)
-    - [What are the specifications?](lang/specs)
-- [Committees](comittees)
-    - [Language Deterioration Committee](committees/ldc)
+- [About the language](About)
+    - [Can I run it?](Run-PyHP➕➕%23)
+    - [What is the documentation?](Documentation)
+- [Committees](Committees)
+    - [Language Deterioration Committee](The%20LDC)
     
