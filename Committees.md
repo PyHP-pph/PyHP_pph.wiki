@@ -1,1 +1,1 @@
-To make a worse language, PyHP++# is designed by committee. There will be multiple committees in the future, including one deciding on the addition of new committees, but for now there is only the [LDC](../The%20LDC)
+To make a worse language, PyHP++# is designed by committee. There will be multiple committees in the future, including one deciding on the addition of new committees, but for now there is only the [LDC](The%20LDC)
